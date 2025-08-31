@@ -427,7 +427,6 @@ Kontribusi sangat diterima! Untuk berkontribusi:
 
 <p align="center">
   <strong>🤖 Happy Robotics! 🔥</strong><br>
-  <em>Dibuat dengan ❤️ untuk komunitas robotika Indonesia</em>
 </p>
 
 <p align="center">
